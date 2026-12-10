@@ -2,6 +2,8 @@
 
 CS 418 Group Project
 
+**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+
 ## Main Findings (Narrative Analysis)
 
 - Overnight crashes (10pm-3am) are way more likely to result in injury than
